@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "mrmaire"
+            }
+        ],
+        "Description": "YAPLASS (Yet Another Plasma Splash Screen) - ArchLinux",
+        "Id": "YaplassArchLinux",
+        "License": "GPL-3.0-only",
+        "Name": "Yaplass - ArchLinux"
+    }
+}
